@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rey de Ases - Carga de Fichas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '955371997520259');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=955371997520259&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: radial-gradient(circle at center, #1a0b2e 0%, #050505 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        @keyframes breathing {
+            0% { transform: scale(1); box-shadow: 0 0 15px rgba(37, 211, 102, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 0 30px rgba(37, 211, 102, 0.7); }
+            100% { transform: scale(1); box-shadow: 0 0 15px rgba(37, 211, 102, 0.4); }
+        }
+        .animate-breathing {
+            animation: breathing 3s ease-in-out infinite;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center py-16 px-4">
+
+    <main class="w-full max-w-lg text-center">
+        
+        <!-- Logo Principal -->
+        <div class="mb-10">
+            <img src="logolauti.png" alt="Logo Principal" class="max-w-[280px] mx-auto drop-shadow-[0_0_20px_rgba(255,215,0,0.5)]">
+        </div>
+
+        <h1 class="text-4xl md:text-5xl font-black uppercase italic leading-tight mb-8">
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-pink-500">ESTAMOS CARGANDO FICHAS</span>
+        </h1>
+
+        <div class="mb-10">
+            <a href="https://wa.me/5493513409071?text=Hola,%20quiero%20crear%20mi%20usuario" 
+               class="inline-flex items-center justify-center gap-3 bg-[#25D366] text-white px-10 py-4 rounded-full font-black text-lg transition-all animate-breathing w-full max-w-xs hover:scale-105">
+                <i class="fab fa-whatsapp text-2xl"></i>
+                CREA TU USUARIO
+            </a>
+            <p class="mt-6 text-gray-400 uppercase tracking-widest text-xs font-light">
+                REY DE ASES • TU CASINO DE CONFIANZA
+            </p>
+        </div>
+
+        <!-- Logos de Pago -->
+        <div class="grid grid-cols-3 gap-3 mt-8">
+            <div class="glass-card p-3 rounded-xl flex items-center justify-center">
+                <img src="mercadopago.png" alt="Mercado Pago" class="h-25 object-contain">
+            </div>
+            <div class="glass-card p-3 rounded-xl flex items-center justify-center">
+                <img src="naranjax.png" alt="Naranja X" class="h-25 object-contain">
+            </div>
+            <div class="glass-card p-3 rounded-xl flex items-center justify-center">
+                <img src="bna.png" alt="Banco Nación" class="h-25 object-contain">
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
